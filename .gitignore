@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.app
+*.dmg
+*.pkg
+
+# Local research clones and machine-specific working files
+work/
